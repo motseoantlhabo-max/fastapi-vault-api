@@ -2,6 +2,7 @@
 VaultAPI entrypoint.
 """
 
+import utils.session
 import os
 from contextlib import asynccontextmanager
 
